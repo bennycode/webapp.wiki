@@ -7,5 +7,6 @@ Backend ideas:
 - Login with Google+
 
 Frontend ideas:
-- Build Admin-Login page with AngularJS
+- Setup Frontend technologies ([Angular with Webpack - ES6 with BabelJS](https://egghead.io/series/angular-and-webpack-for-modular-applications))
+- Build Admin-Login page
 - Build YouTube importer (with YouTube API v3)
