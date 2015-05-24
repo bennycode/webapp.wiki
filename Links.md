@@ -1,3 +1,7 @@
+## Bash
+- [Comparison Operators](http://www.tldp.org/LDP/abs/html/comparison-ops.html)
+- [AngularJS Performance in Large Applications](https://www.airpair.com/angularjs/posts/angularjs-performance-large-applications)
+
 ## Maven
 - [Maven Default Lifecycle Phases](http://www.avajava.com/tutorials/lessons/what-are-the-phases-of-the-maven-default-lifecycle.html)
 
