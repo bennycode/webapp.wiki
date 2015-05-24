@@ -1,0 +1,24 @@
+## Maven
+- [Maven Default Lifecycle Phases](http://www.avajava.com/tutorials/lessons/what-are-the-phases-of-the-maven-default-lifecycle.html)
+
+1. validate
+1. generate-sources
+1. process-sources
+1. generate-resources
+1. process-resources
+1. compile
+1. process-classes
+1. generate-test-sources
+1. process-test-sources
+1. generate-test-resources
+1. process-test-resources
+1. test-compile
+1. test
+1. prepare-package (Maven 2.1+)
+1. package
+1. pre-integration-test
+1. integration-test
+1. post-integration-test
+1. verify
+1. install
+1. deploy
