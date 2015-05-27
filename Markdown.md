@@ -1,3 +1,6 @@
+**Ideas**
+- [Markdown with YAML front matter](http://learn.getgrav.org/content/content-pages#page-file)
+
 ## Separate pages
 
 ```markdown
