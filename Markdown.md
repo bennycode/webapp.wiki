@@ -1,5 +1,6 @@
 **Ideas**
-- [Markdown with YAML front matter](http://learn.getgrav.org/content/content-pages#page-file)
+- [Concept: Markdown with YAML front matter](http://learn.getgrav.org/content/content-pages#page-file)
+- https://github.com/bradfrost/atomic-design/blob/master/chapter-1.md
 
 ## Separate pages
 
