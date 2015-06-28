@@ -30,3 +30,12 @@ The name of this slide is {{ name }}.
 .footnote[.red.bold[*] Important footnote]
 ```
 
+## List in lists
+
+```markdown
+- Use some simple functions
+- - $toUpper
+- - $toLower
+- - $add
+- - $multiply
+```
