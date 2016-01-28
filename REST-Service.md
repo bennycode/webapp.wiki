@@ -8,16 +8,16 @@
 
 ```json
 [ 
-    { 
-        "id": 8, 
-        "name": "Android", 
-        "color": "#8CBE29", 
-        "numberOfVideos": 211, 
-        "availableLanguages": [ 
-            "German", 
-            "English" 
-        ] 
-    },  
-    … 
-] 
+  { 
+    "id": 8, 
+    "name": "Android", 
+    "color": "#8CBE29", 
+    "numberOfVideos": 211, 
+    "availableLanguages": [ 
+      "German", 
+      "English" 
+    ] 
+  },  
+  … 
+]
 ```
