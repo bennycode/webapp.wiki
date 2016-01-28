@@ -27,7 +27,7 @@
 ### Playlists
 
 ```json
- 
+[
   { 
     "id": 16, 
     "name": "Android in 90 Minuten", 
@@ -64,6 +64,7 @@
     "downloadUrl": null, 
     "permalink": "http://www.welovecoding.com/tutorials/android/android-in-90-
 minuten?video=0" 
-  } 
+  },
+  ...
 ]
 ```
