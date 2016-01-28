@@ -6,6 +6,8 @@
 
 ## Examples
 
+### Category
+
 ```json
 [ 
   { 
