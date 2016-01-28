@@ -50,3 +50,20 @@
   ... 
 ]
 ```
+
+### Videos
+
+```json
+[ 
+  { 
+    "id": 304, 
+    "name": "GameDuell Mobile Tech Talk", 
+    "description": null, 
+    "code": "jvM1THD1xSo", 
+    "previewImageUrl": "http://img.youtube.com/vi/jvM1THD1xSo/1.jpg", 
+    "downloadUrl": null, 
+    "permalink": "http://www.welovecoding.com/tutorials/android/android-in-90-
+minuten?video=0" 
+  } 
+]
+```
