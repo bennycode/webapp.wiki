@@ -6,7 +6,7 @@
 
 ## Examples
 
-### Category
+### Categories
 
 ```json
 [ 
@@ -21,5 +21,32 @@
     ] 
   },  
   … 
+]
+```
+
+### Playlists
+
+```json
+ 
+  { 
+    "id": 16, 
+    "name": "Android in 90 Minuten", 
+    "language": "German", 
+    "categoryName": "Android", 
+    "providerName": "YouTube", 
+    "numberOfVideos": 1, 
+    "description": null, 
+    "owner": { 
+      "name": "Lars Vogel", 
+      "website": "http://www.vogella.com/", 
+      "description": null 
+    }, 
+    "status": { 
+      "playable": true, 
+      "errorless": true, 
+      "embeddable": true 
+    },     "difficulty": null 
+  }, 
+  ... 
 ]
 ```
