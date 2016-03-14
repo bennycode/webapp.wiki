@@ -3,6 +3,9 @@
 - [AngularJS Performance in Large Applications](https://www.airpair.com/angularjs/posts/angularjs-performance-large-applications)
 
 ## Maven
+
+**Maven Default Lifecycle Phases**
+
 - [Maven Default Lifecycle Phases](http://www.avajava.com/tutorials/lessons/what-are-the-phases-of-the-maven-default-lifecycle.html)
 
 1. validate
