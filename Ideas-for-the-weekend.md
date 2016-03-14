@@ -7,7 +7,7 @@ Backend ideas:
 - [ ] Login with Google+
 
 Frontend ideas:
-- [x] Setup Frontend technologies
+- [ ] Setup Frontend technologies
 - [ ] Build Admin-Login page
 - [ ] Build YouTube importer (with YouTube API v3)
 
