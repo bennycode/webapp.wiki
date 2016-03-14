@@ -4,7 +4,7 @@
 
 ## Maven
 
-**Maven Default Lifecycle Phases**
+### Maven Default Lifecycle Phases
 
 - [Maven Default Lifecycle Phases](http://www.avajava.com/tutorials/lessons/what-are-the-phases-of-the-maven-default-lifecycle.html)
 
