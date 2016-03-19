@@ -17,6 +17,8 @@ mvn compile:testCompile
 mvn failsafe:integration-test
 ```
 
+- [Specifying a Plugin's Prefix](https://maven.apache.org/guides/introduction/introduction-to-plugin-prefix-mapping.html)
+
 1. validate
 1. generate-sources
 1. process-sources
