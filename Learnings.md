@@ -8,6 +8,13 @@
 
 - [Maven Default Lifecycle Phases](http://www.avajava.com/tutorials/lessons/what-are-the-phases-of-the-maven-default-lifecycle.html)
 
+> You can't call the life-cycle-phase itself but you can call the goals of the plugins which are bound to the life-cycle-phases.
+
+```bash
+mvn compile:testCompile
+mvn failsafe:integration-test
+```
+
 1. validate
 1. generate-sources
 1. process-sources
