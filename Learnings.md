@@ -11,6 +11,8 @@
 > You can't call the life-cycle-phase itself but you can call the goals of the plugins which are bound to the life-cycle-phases.
 
 ```bash
+# You must specify a valid lifecycle phase or a goal in the format <plugin-prefix>:<goal> or <plugin-group-id>:<plugin-artifact-id>[:<plugin-version>]:<goal>
+
 mvn compile:testCompile
 mvn failsafe:integration-test
 ```
