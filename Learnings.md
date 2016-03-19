@@ -19,6 +19,33 @@ mvn failsafe:integration-test
 
 - [Specifying a Plugin's Prefix](https://maven.apache.org/guides/introduction/introduction-to-plugin-prefix-mapping.html) (If your plugin's artifactId fits this pattern, Maven will automatically map your plugin to the correct prefix in the metadata stored within your plugin's groupId path on the repository.)
 
+**Example**
+
+```xml
+<plugin>
+  <groupId>com.github.eirslett</groupId>
+  <artifactId>frontend-maven-plugin</artifactId>
+  <version>0.0.29</version>
+  <configuration>
+    <installDirectory>target</installDirectory>
+  </configuration>
+  <executions>
+    <execution>
+      <id>bower install</id>
+      <goals>
+        <goal>bower</goal>
+      </goals>
+      <phase>generate-resources</phase>
+      <configuration>
+        <arguments>install</arguments>
+      </configuration>
+    </execution>
+  </executions>
+</plugin>
+```
+
+`frontend-maven-plugin` follows the name convention `${prefix}-maven-plugin`, so we can execute the bower task with `mvn frontend:bower`.
+
 1. validate
 1. generate-sources
 1. process-sources
