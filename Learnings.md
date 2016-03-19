@@ -17,7 +17,7 @@ mvn compile:testCompile
 mvn failsafe:integration-test
 ```
 
-- [Specifying a Plugin's Prefix](https://maven.apache.org/guides/introduction/introduction-to-plugin-prefix-mapping.html)
+- [Specifying a Plugin's Prefix](https://maven.apache.org/guides/introduction/introduction-to-plugin-prefix-mapping.html) (If your plugin's artifactId fits this pattern, Maven will automatically map your plugin to the correct prefix in the metadata stored within your plugin's groupId path on the repository.)
 
 1. validate
 1. generate-sources
