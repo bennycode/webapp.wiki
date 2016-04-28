@@ -9,9 +9,11 @@
 ## Error Tracking Services
 - https://airbrake.io/
 - https://bugsnag.com/
+- https://getsentry.com/
+- https://www.honeybadger.io/
 - https://raygun.com/
 - https://rollbar.com/
-- https://getsentry.com/
+- https://trackjs.com/
 
 ## Continuous Integration Services
 - https://codeship.com/
