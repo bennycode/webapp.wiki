@@ -5,3 +5,9 @@
 - Use a test factory
 - Nightwatch E2E tests
 - Proper error handling & propagation
+
+## Error Tracking Services
+- https://airbrake.io/
+- https://bugsnag.com/
+- https://raygun.com/
+- https://rollbar.com/
