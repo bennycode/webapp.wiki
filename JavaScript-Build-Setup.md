@@ -16,8 +16,17 @@
 - https://trackjs.com/
 
 ## Continuous Integration Services
+- http://www.appveyor.com/
 - https://codeship.com/
+- https://drone.io/
+- https://hosted-ci.com/
+- https://magnum-ci.com/
+- https://semaphoreci.com/
+- https://shippable.com/
+- https://snap-ci.com/
+- https://solanolabs.com/
 - https://travis-ci.com/
+- http://wercker.com/
 
 ## Browser Testing Services
 - https://www.browserstack.com/
