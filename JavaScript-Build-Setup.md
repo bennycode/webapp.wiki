@@ -1,0 +1,5 @@
+- Debugging TypeScript
+- Fake Backend
+- Fail build on to little code coverage
+- Execute tests as you type
+- Use a test factory
