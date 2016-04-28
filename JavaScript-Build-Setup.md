@@ -4,3 +4,4 @@
 - Execute tests as you type
 - Use a test factory
 - Nightwatch E2E tests
+- Proper error handling & propagation
