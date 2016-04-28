@@ -3,3 +3,4 @@
 - Fail build on to little code coverage
 - Execute tests as you type
 - Use a test factory
+- Nightwatch E2E tests
