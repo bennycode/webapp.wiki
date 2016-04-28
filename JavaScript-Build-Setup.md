@@ -11,3 +11,4 @@
 - https://bugsnag.com/
 - https://raygun.com/
 - https://rollbar.com/
+- https://getsentry.com/
