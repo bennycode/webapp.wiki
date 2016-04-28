@@ -32,7 +32,6 @@
 - http://wercker.com/
 
 ## Browser Testing Services
-- https://www.browserling.com/
 - https://www.browserstack.com/
 - https://saucelabs.com/
 - https://testling.com/
