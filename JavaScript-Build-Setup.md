@@ -18,7 +18,9 @@
 ## Continuous Integration Services
 - http://www.appveyor.com/
 - https://codeship.com/
+- http://deploybot.com/
 - https://drone.io/
+- https://greenhouseci.com/
 - https://hosted-ci.com/
 - https://magnum-ci.com/
 - https://semaphoreci.com/
@@ -26,6 +28,7 @@
 - https://snap-ci.com/
 - https://solanolabs.com/
 - https://travis-ci.com/
+- https://vexor.io/
 - http://wercker.com/
 
 ## Browser Testing Services
