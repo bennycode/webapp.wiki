@@ -8,6 +8,7 @@
 ### Material Design Lite
 - [Learning Material Design Lite: Cards](http://webdesign.tutsplus.com/tutorials/learning-material-design-lite-cards--cms-24633)
 - [Build a static site with Material Design Lite](http://www.creativebloq.com/web-design/build-static-site-material-design-lite-21619409)
+- [Material Design Lite Tutorial](http://www.tutorialspoint.com/materialdesignlite/)
 
 ## Scripting
 
