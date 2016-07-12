@@ -5,6 +5,9 @@
 - [A Quick Introduction to Materialize.css](https://www.youtube.com/watch?v=sDARfYsFRd0)
 - http://www.tutorialspoint.com/materialize/index.htm
 
+### Material Design Lite
+- [Learning Material Design Lite: Cards](http://webdesign.tutsplus.com/tutorials/learning-material-design-lite-cards--cms-24633)
+
 ## Scripting
 
 ### Angular 2
