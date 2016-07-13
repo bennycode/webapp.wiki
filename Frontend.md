@@ -11,6 +11,10 @@
 - [Material Design Lite Tutorial](http://www.tutorialspoint.com/materialdesignlite/)
 - [Material Design Icons](https://google.github.io/material-design-icons/)
 
+#### Grid
+
+A grid has 12 columns in the desktop size screen, 8 in the tablet size screen, and 4 in the phone size screen, where each size have predefined margins and gutters.
+
 ## Scripting
 
 ### Angular 2
