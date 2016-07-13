@@ -15,6 +15,10 @@
 
 A grid has 12 columns in the desktop size screen, 8 in the tablet size screen, and 4 in the phone size screen, where each size have predefined margins and gutters.
 
+#### Cards
+
+Not responsive: https://github.com/google/material-design-lite/issues/820
+
 ## Scripting
 
 ### Angular 2
